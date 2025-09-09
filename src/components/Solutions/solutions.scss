@@ -1,0 +1,39 @@
+.solutions-container{
+    background-color: #4CAF50;
+    display: flex;
+    flex-direction: column;
+    border-radius: 25px;
+    align-items: center;
+    justify-content: space-between;
+}
+.solutions-t{
+    color: white;
+    align-items: center;
+    display: flex;
+    font-size: 24px;
+}
+.solution-i{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 140px;
+  line-height: 0px;  
+}
+
+.solution-items{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    // background-color: aqua;
+    font-size: 24px;
+    img{
+    width:  205px;
+    height: 136px;
+    }
+    .solutions-itmes-h{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

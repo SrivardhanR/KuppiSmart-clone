@@ -1,0 +1,73 @@
+.container-hero{
+    border-bottom: none;
+    display: flex;
+    align-items: center;
+    margin: 50px;
+    margin-top: 70px;
+    margin-bottom: 70px;
+    gap: 8rem;
+}
+.hero-left{
+    margin-left: 40px;
+    // background-color: aqua;
+    h1{
+        font-size: 50px;
+    }
+    .signature{
+        float :right;
+    }
+    .hero-h1{
+        color: #4CAF50;
+    }
+    .hero-left-headings{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        // background-color: purple;
+        line-height: 0px;
+    }
+    .hero-left-sub{
+        color: gray;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-end;
+        // background-color: purple;
+        line-height: 0px;
+    }
+    .clearfix {
+        clear: both; 
+    }
+    .hero-contact{
+        display: flex;
+        justify-content: center;
+        
+        .hero-contact-div{
+            display: flex;
+            max-width: fit-content;
+            background-color: #4CAF50;
+            color: white;
+            size: 18px;
+            padding: 10px 20px;
+            border-radius: 5px;
+            align-items: center;
+            margin-top: 10px;
+            button{
+            all: unset;        
+            cursor: pointer;
+            }
+        }
+        .hero-contact-div:hover{
+            background-color: #36bf3b;
+        }
+    }
+}
+.hero-right{
+    img{
+        height: 398px;
+        width: 560px;
+    }
+    transition: transform 0.3s ease;
+}
+.hero-right:hover{
+    transform: scale(1.08);
+}

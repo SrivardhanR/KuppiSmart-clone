@@ -1,0 +1,28 @@
+.container{
+    display: flex;
+    // background-color: aqua;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: space-between; 
+    border-bottom: 2px solid grey;
+    padding: 0 5%; 
+}
+.left{
+    cursor: pointer;
+    transform: scale(0.8);
+}
+.right{
+    display: flex;
+    gap: 40px; /* space between buttons/links */
+    font-size: 18px;
+    button{
+        all: unset;        
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between; 
+    }
+    button:hover{
+    color: #4CAF50;
+    }
+}
+
